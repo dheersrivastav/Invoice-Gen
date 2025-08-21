@@ -157,14 +157,14 @@ export default function AddProducts() {
                 </Card>
 
                 <div className="mt-6 sm:mt-8 flex justify-center">
-                    <button
+                    <Button
                         size="lg"
                         onClick={generate}
                         disabled={items.length === 0 || isGenerating}
                         className={isGenerating ? 'scale-[0.98] opacity-90 bg-[#303030] text-[#CCF575] font-semibold px-5 sm:px-6 py-2 rounded-lg transition-all text-sm sm:text-base' : 'bg-[#303030] text-[#CCF575] font-semibold px-5 sm:px-6 py-2 rounded-lg transition-all text-sm sm:text-base'}
                     >
                         {isGenerating ? 'Generating…' : 'Generate PDF Invoice'}
-                    </button>
+                    </Button>
                 </div>
             </div>
         </>
