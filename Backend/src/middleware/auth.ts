@@ -3,6 +3,8 @@ import jwt from 'jsonwebtoken';
 
 export interface AuthedRequest extends Request {
   userId?: string;
+  headers: Request['headers'];
+  body: any;
 }
 
 export default function auth(req: AuthedRequest, res: Response, next: NextFunction) {
